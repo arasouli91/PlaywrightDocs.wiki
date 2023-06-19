@@ -62,7 +62,7 @@ Step 3: Add Steps and Record in Playwright Inspector:
 Step 4: Run the Test and Use Playwright Inspector:
 
 1. Open a terminal and navigate to your project directory.
-2. Execute the test by running `npx folio`.
+2. Execute the test by running `npx playwright test`.
 3. When the test reaches the `await page.pause()` statement, it will pause the execution.
 4. In the terminal, you will see a message similar to `BrowserContexts: press "i" to launch the Playwright Inspector`.
 5. Press the "i" key to launch the Playwright Inspector. This will open a new browser window with the test page and the Inspector UI.
