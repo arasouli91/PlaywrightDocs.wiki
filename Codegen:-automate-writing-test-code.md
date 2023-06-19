@@ -1,5 +1,29 @@
 Use **Codegen** and the **Playwright Inspector** to record and generate automated test code. We'll use an example of a user navigating through a UI, performing actions, and then **generating the corresponding test code**.
 
+### Here's a breakdown of what Codegen means:
+
+1. Codegen: Codegen refers to the process of automatically generating code based on recorded interactions or steps performed in an application. In the context of Playwright, it likely refers to generating code for automated tests.
+
+2. await page.pause(): `page.pause()` is a method provided by Playwright that allows you to pause the test execution at a specific point. By adding `await page.pause()` to the test case, the execution of the test will pause at that point, giving you an opportunity to perform interactions or record steps in the application being tested.
+
+3. Playwright Inspector: The Playwright Inspector is a powerful tool provided by Playwright that allows you to interactively record and inspect the steps performed during a test. It provides a visual representation of the application, captures the actions you perform, and generates code based on those actions.
+
+Based on the information provided, it seems that the mentioned approach is suggesting the following workflow:
+
+1. Place `await page.pause()` at a specific point in the test case where you want to record the interactions or steps.
+
+2. Execute the test, and when it reaches the `await page.pause()` statement, the test execution will pause.
+
+3. Open the Playwright Inspector tool, which allows you to visually interact with the application.
+
+4. Perform the desired interactions or steps in the application within the Playwright Inspector.
+
+5. As you perform the interactions, the Playwright Inspector will generate the corresponding code based on those actions.
+
+This approach enables you to generate code for automated tests by visually recording the steps using the Playwright Inspector.
+
+# Tutorial
+
 Step 1: Create a Test File:
 
 1. Create a new file called `example.test.ts`.
