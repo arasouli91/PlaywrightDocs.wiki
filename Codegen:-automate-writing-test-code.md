@@ -1,4 +1,4 @@
-Use Codegen and the Playwright Inspector to record and generate automated test code. We'll use an example of a user navigating through a UI, performing actions, and then generating the corresponding test code.
+Use **Codegen **and the **Playwright Inspector** to record and generate automated test code. We'll use an example of a user navigating through a UI, performing actions, and then **generating the corresponding test code**.
 
 Step 1: Create a Test File:
 
